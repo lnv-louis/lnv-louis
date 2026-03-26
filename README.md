@@ -19,13 +19,13 @@
 
 Building production agentic systems that process real-time equity data across 2,000+ instruments, with 31 integrated tool APIs. Proven track record of reducing latency 4x and infrastructure costs by 60-80%. UCL Computer Science.
 
-**Currently:** Co-founder & CTO at a fintech AI startup (multi-agent orchestration, real-time financial data, SEC filings, market intelligence) and co-founder of **The Hack Collective** — one of the UK's largest hackathon communities (650+ members, partnered with Kickstart Global).
+**Currently:** Founding Engineer at a fintech AI startup (multi-agent orchestration, real-time financial data, SEC filings, market intelligence) and co-founder of **The Hack Collective** — one of the UK's largest hackathon communities (650+ members, partnered with Kickstart Global).
 
 ---
 
 ## Work
 
-**Fintech AI Platform** | Co-founder & CTO (Nov 2025 - Present)
+**Fintech AI Platform** | Founding Engineer (Nov 2025 - Present)
 - Architected a production multi-agent orchestration system with 31 financial APIs covering equity screening, dark pool analysis, SEC filings, and market intelligence
 - Built multi-tier caching (L1 in-memory, L2 Redis) with graceful degradation, cutting API costs 60-80%
 - Designed a schema-driven component rendering pipeline (50+ Zod-validated components) powering the Claude Agent SDK frontend with integrated E2B sandboxes
